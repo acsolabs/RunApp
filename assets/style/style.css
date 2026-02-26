@@ -1,0 +1,68 @@
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url(../fonts/SourceSansPro-Light.ttf);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style-type: none;
+  font-family: "Source sans Pro", sans-serif;
+}
+
+h1 {
+  font-size: 3.4rem;
+  font-weight: 400;
+  padding: 20px 0;
+}
+
+h2 {
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+p {
+  font-size: 0.9rem;
+  letter-spacing: -1px;
+  line-height: 1.4rem;
+  padding: 10px 0;
+}
+
+.button {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: px;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: rgb(12, 12, 12);
+  background: none;
+  padding: 10px 20px;
+  border: 1px solid rgba(12, 12, 12, 0.08);
+  border-radius: 50px;
+  transition: 0.3s ease;
+}
+.button:hover,
+a:hover {
+  color: skyblue;
+  border: 1px solid skyblue;
+}
+
+a {
+  display: flex;
+  text-decoration: none;
+}
+
+a i {
+  color: rgb(12, 12, 12);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  width: 32px;
+  height: 32px;
+  border-radius: 50px;
+}
+
+/* ************************************************* */
+
+header {
+}
