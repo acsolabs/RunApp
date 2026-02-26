@@ -14,19 +14,21 @@
 h1 {
   font-size: 3.4rem;
   font-weight: 400;
-  padding: 20px 0;
+  padding-bottom: 15px;
 }
 
 h2 {
   font-size: 1.8rem;
   font-weight: 500;
+  padding: 15px 0;
 }
 
 p {
   font-size: 0.9rem;
-  letter-spacing: -1px;
   line-height: 1.4rem;
-  padding: 10px 0;
+  text-align: justify;
+  max-width: 87%;
+  padding-bottom: 15px;
 }
 
 .button {
@@ -41,6 +43,7 @@ p {
   padding: 10px 20px;
   border: 1px solid rgba(12, 12, 12, 0.08);
   border-radius: 50px;
+  cursor: pointer;
   transition: 0.3s ease;
 }
 .button:hover,
@@ -62,7 +65,67 @@ a i {
   border-radius: 50px;
 }
 
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 30px;
+}
+
 /* ************************************************* */
 
 header {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 50% 50%;
 }
+
+.img-banner {
+  background: url(../img/banner.jpg) fixed right/cover;
+}
+
+/* ===================== Section 1 ====================== */
+
+.section-1 {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  min-height: 500px;
+}
+.section-1 .img {
+  background: url(../img/img-left.jpg) center/cover;
+}
+
+/* ===================== Section 2 ====================== */
+.section-2 {
+  display: grid;
+  grid-template-columns: 60% 40%;
+  min-height: 500px;
+}
+
+.section-2 .img {
+  background: url(../img/img-right.jpg) center/cover;
+}
+
+/* ===================== Contact ====================== */
+
+.contact {
+  text-align: center;
+}
+
+.contact h2 {
+  margin: 80px auto 10px;
+  padding-top: 20px;
+}
+
+.contact p {
+  max-width: 100%;
+  text-align: center;
+}
+
+/* form {
+  margin-top: 50px;
+}
+
+.form-grid{
+
+} */
